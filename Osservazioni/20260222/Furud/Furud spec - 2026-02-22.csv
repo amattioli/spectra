@@ -1,0 +1,59 @@
+short_label,rank,wavelength_A,amplitude,fwhm_A,tag,label_status,discard_reason,labels
+He I 3705,A,3702.77,0.0628,5.75,other,confirmed,,He I 3705.0
+H-13 /He I 3733-34,A,3734.21,0.1493,5.99,other,confirmed,,"H I 3734.4, He I 3732.9"
+H-12  3750,A,3749.92,0.2408,8.84,other,confirmed,,"H I 3750.1, H I 3750.2"
+H-11  3771,A,3770.64,0.3257,9.89,other,confirmed,,"H I 3770.6, H I 3770.7"
+H-10  3798,A,3798.09,0.3775,10.96,other,confirmed,,H I 3797.9
+He I 3820,A,3819.5,0.1354,5.65,other,confirmed,,He I 3819.6
+H-9  3835,A,3835.54,0.4314,10.62,Balmer,confirmed,,H I 3835.4
+,A,3844.21,0.017,5.5,other,uncertain_discarded,confirm frac too low (0.30),
+He I 3872,A,3871.09,0.0317,9.47,other,confirmed,,He I 3871.8
+H-8 /He I 3889,A,3889.38,0.4562,11.38,Balmer,confirmed,,"H I 3889.0, He I 3888.7"
+C II 3921,A,3921.46,0.0309,33.84,other,confirmed,,C II 3920.7
+Hε  3970,A,3970.5,0.4675,11.96,Balmer,confirmed,,"H I 3970.0, H I 3970.1"
+He I 4009,A,4010.03,0.0828,6.46,other,confirmed,,He I 4009.3
+He I 4026,A,4026.79,0.1954,6.68,other,confirmed,,He I 4026.2
+Hδ  4102,A,4102.59,0.4373,11.34,Balmer,confirmed,,"H I 4101.7, H I 4101.8"
+He I 4144,A,4144.78,0.113,6.68,other,confirmed,,He I 4143.8
+He I 4169,A,4169.27,0.0161,13.55,other,confirmed,,He I 4169.0
+C II 4267,A,4268.3,0.0333,5.69,other,confirmed,,C II 4267.3
+,A,4332.3,0.0185,6.08,other,confirmed,,S III 4332.7
+Hγ  4340,A,4341.29,0.4246,11.56,Balmer,confirmed,,"H I 4340.4, H I 4340.5"
+,A,4351.76,0.0171,8.48,other,confirmed,,Fe II 4351.8
+He I 4388,A,4388.98,0.1232,6.95,other,confirmed,,He I 4387.9
+He I 4438,A,4437.37,0.0127,12.07,other,confirmed,,He I 4437.6
+,A,4466.79,0.0193,6.52,other,uncertain_discarded,confirm frac too low (0.35),
+He I 4471,A,4472.24,0.1735,6.57,other,confirmed,,He I 4471.5
+Mg II 4481,A,4481.88,0.0478,7.28,other,confirmed,,"Mg II 4481.1, Mg II 4481.3"
+Si III/S II 4552-53,A,4552.23,0.0104,8.25,other,confirmed,,"Si III 4552.6, S II 4552.4"
+He I 4713,A,4713.91,0.0463,7.06,other,confirmed,,"He I 4713.1, He I 4713.2"
+,A,4851.6,0.0175,8.72,other,uncertain_discarded,confirm frac too low (0.21),
+,A,4854.27,0.0068,4.59,other,uncertain_discarded,confirm frac too low (0.06),
+Hβ  4861,A,4861.93,0.386,12.21,Balmer,confirmed,,"H I 4861.3, H I 4861.4"
+,A,4872.2,0.0093,7.41,other,uncertain_discarded,confirm frac too low (0.06),
+He I 4922,A,4922.49,0.108,7.31,other,confirmed,,He I 4921.9
+He I 5016,A,5016.3,0.0505,6.86,other,confirmed,,He I 5015.7
+Si II 5041,A,5040.16,0.0238,19.4,other,confirmed,,Si II 5041.0
+He I 5048,A,5048.84,0.0142,5.33,other,confirmed,,He I 5047.7
+Si II 5056,A,5057.23,0.0133,5.8,other,confirmed,,"Si II 5056.0, Si II 5056.3"
+S II 5640,A,5643.25,0.0088,11.13,other,confirmed,,S II 5640.4
+,A,5690.98,0.0094,17.28,other,uncertain_discarded,confirm frac too low (0.31),
+He I 5876,A,5877.01,0.0886,8.19,other,confirmed,,He I 5875.6
+,A,5892.3,0.0713,18.38,other,uncertain_discarded,confirm frac too low (0.20),
+,A,5901.19,0.0247,5.02,other,uncertain_discarded,confirm frac too low (0.11),
+,A,5908.62,0.0154,7.72,other,uncertain_discarded,confirm frac too low (0.02),
+,A,5920.73,0.064,13.77,other,uncertain_discarded,confirm frac too low (0.02),
+,A,5933.26,0.0168,3.68,other,uncertain_discarded,confirm frac too low (0.10),
+,A,5945.41,0.0805,12.42,other,uncertain_discarded,confirm frac too low (0.04),
+,A,5958.32,0.0271,5.57,other,uncertain_discarded,confirm frac too low (0.32),
+,A,5968.93,0.0394,12.5,other,uncertain_discarded,confirm frac too low (0.01),
+Si II 5979,A,5978.45,0.0139,4.8,other,confirmed,,Si II 5978.9
+,A,5988.95,0.0242,20,other,uncertain_discarded,confirm frac too low (0.02),
+,A,6279.25,0.1186,7.19,other,uncertain_discarded,confirm frac too low (0.00),
+,A,6295.1,0.0347,20,other,uncertain_discarded,confirm frac too low (0.02),
+Si II 6347,A,6348.32,0.018,5.39,other,confirmed,,Si II 6347.1
+Si II 6371,A,6372.38,0.0168,5.31,other,confirmed,,Si II 6371.4
+,A,6480.47,0.0553,27.07,other,uncertain_discarded,confirm frac too low (0.03),
+,A,6516.7,0.0654,7.53,other,uncertain_discarded,confirm frac too low (0.00),
+Hα  6563,A,6563.83,0.2879,13.9,Balmer,confirmed,,"H I 6562.9, H I 6562.7"
+He I 6678,A,6679.03,0.0717,7.4,other,confirmed,,He I 6678.1

@@ -1,0 +1,115 @@
+﻿short_label,rank,wavelength_A,amplitude,fwhm_A,tag,label_status,discard_reason,labels
+Fe I 3707-09,A,3708.42,0.1337,7.66,other,confirmed,,"Fe I 3707.8, Fe I 3707.1, Fe I 3709.2"
+Ni I/Ti II 3722,A,3721.15,0.1222,3.34,other,confirmed,,"Ni I 3722.5, Ti II 3721.6"
+Fe I/Ni I 3733-37,A,3734.22,0.2164,4.54,other,confirmed,,"Fe I 3734.9, Ni I 3736.8, Fe I 3733.3"
+Fe I 3748,A,3747.59,0.3835,5.63,other,confirmed,,Fe I 3748.3
+Ni I 3792,A,3791.93,0.3536,14.85,other,confirmed,,Ni I 3792.3
+Ni I/Fe I 3794-95,A,3794.0,0.3878,11.69,other,confirmed,,"Ni I 3793.6, Fe I 3795.0"
+Fe I 3816,A,3815.36,0.1622,5.6,other,confirmed,,Fe I 3815.8
+Fe I 3824-26,A,3825.72,0.1396,5.7,other,confirmed,,"Fe I 3824.4, Fe I 3825.9"
+Fe I/Mg I/Ni I 3832-34,A,3834.52,0.4014,13.99,Balmer,confirmed,,"Fe I 3834.2, Mg I 3832.3, Ni I 3831.7"
+H-9 /Ti II/Mg I 3835-38,A,3835.11,0.4403,9.51,Balmer,confirmed,,"H I 3835.4, Ti II 3836.1, Mg I 3838.3"
+Fe I 3850,A,3850.4,0.1311,6.98,other,confirmed,,Fe I 3850.0
+Ni I/Fe I 3856-58,A,3855.27,0.1165,14.87,other,confirmed,,"Ni I 3858.3, Fe I 3856.4"
+H-8  3889,A,3886.56,0.2954,32.43,Balmer,confirmed,,H I 3889.0
+Ca II 3934,A,3933.33,0.6232,29.95,Balmer,confirmed,,Ca II 3933.7
+Hε /Ca II 3968-70,A,3970.51,0.6199,22.28,Balmer,confirmed,,"Ca II 3968.5, H I 3970.0, H I 3970.1"
+Dy II 4000,A,4000.85,0.2054,15.72,other,confirmed,,Dy II 4000.4
+Ti II 4025-28,A,4026.83,0.0805,12.64,other,confirmed,,"Ti II 4025.1, Ti II 4028.3"
+Mn I 4033,A,4032.52,0.2127,5.34,other,confirmed,,Mn I 4033.1
+Ti II 4054,A,4053.9,0.1174,4.9,other,confirmed,,Ti II 4053.8
+Fe I 4064,A,4065.17,0.0727,5.6,other,confirmed,,Fe I 4063.6
+Sr II 4078,A,4076.7,0.1444,6.9,other,confirmed,,Sr II 4077.7
+Fe I 4082,A,4081.06,0.1433,20.0,other,confirmed,,Fe I 4082.1
+La II 4087,A,4086.75,0.0494,2.01,other,confirmed,,La II 4086.7
+Hδ /Si I 4102-03,A,4103.12,0.2472,15.93,Balmer,confirmed,,"H I 4101.7, H I 4101.8, Si I 4102.9"
+Fe I 4128,A,4126.86,0.2154,17.81,other,confirmed,,Fe I 4127.8
+Fe I/Eu II 4130-32,A,4131.52,0.1214,5.09,other,confirmed,,"Fe I 4132.1, Eu II 4129.7"
+Fe I 4158,A,4156.22,0.1011,25.63,other,confirmed,,Fe I 4157.8
+Y II 4178,A,4176.28,0.3104,8.84,other,confirmed,,Y II 4177.5
+Fe I/Ce II 4187-88,A,4186.4,0.1027,9.32,other,confirmed,,"Fe I 4187.0, Fe I 4187.8, Ce II 4186.6, Fe I 4187.6"
+V II/Fe I 4204-05,A,4204.1,0.1673,9.01,other,confirmed,,"V II 4205.1, Fe I 4204.0"
+Fe I/Sr II 4216-18,A,4216.57,0.0528,2.6,other,confirmed,,"Sr II 4215.5, Fe I 4216.2, Fe I 4217.6"
+Ca I/Fe I 4227,A,4226.43,0.2063,4.7,other,confirmed,,"Ca I 4226.7, Fe I 4227.4"
+,A,4237.78,0.1285,22.21,other,unresolved_blend,"blend of 217 lines in window, strongest explains only 5% (< 6% needed)",
+Fe I 4251,A,4250.17,0.1316,38.46,other,confirmed,,Fe I 4250.8
+Cr I/Fe I/Fe II 4272-75,A,4273.47,0.2286,6.63,other,confirmed,,"Cr I 4274.8, Fe I 4271.8, Fe II 4273.3"
+Ti II/Fe I 4290-94,A,4293.52,0.2728,20.0,other,confirmed,,"Ti II 4294.1, Ti II 4290.2, Fe I 4294.1"
+Ti II/Fe I 4308,A,4308.36,0.2512,18.72,other,confirmed,,"Ti II 4307.9, Fe I 4307.9"
+Ti II 4315-21,A,4318.27,0.0584,8.05,other,confirmed,,"Ti II 4316.8, Ti II 4315.0, Ti II 4320.9"
+Hγ /Ti II 4338-40,A,4338.81,0.2664,26.16,Balmer,confirmed,,"Ti II 4337.9, H I 4340.4, H I 4340.5"
+Ti II 4341-44,A,4342.55,0.1873,5.97,other,confirmed,,"Ti II 4344.3, Ti II 4341.4"
+Ti II 4368,A,4369.46,0.12,39.95,other,confirmed,,Ti II 4367.6
+Ti II/Fe II/Fe I/Sc II 4384-87,A,4385.82,0.2449,5.36,other,confirmed,,"Ti II 4386.9, Fe II 4385.4, Fe I 4383.5, Sc II 4384.8"
+Ti II 4395-4400,A,4399.87,0.1651,32.64,other,confirmed,,"Ti II 4399.8, Ti II 4395.0"
+Ti II/Fe II/Sc II/Fe I 4415-18,A,4416.99,0.2369,7.63,other,confirmed,,"Ti II 4417.7, Fe II 4416.8, Sc II 4415.6, Fe I 4415.1"
+Fe I/Sc II/Ti II 4431-33,A,4432.28,0.0829,5.01,other,confirmed,,"Sc II 4431.4, Ti II 4432.1, Fe I 4430.6, Fe I 4433.2"
+Ti II/Fe I 4443-45,A,4444.13,0.1783,7.52,other,confirmed,,"Ti II 4443.8, Ti II 4444.6, Fe I 4443.2, Ti II 4444.5"
+Fe I/Ti II 4462-64,A,4461.75,0.1709,19.7,other,confirmed,,"Fe I 4462.0, Fe I 4461.6, Ti II 4464.4"
+Ti II 4468-69,A,4469.52,0.1123,5.0,other,confirmed,,"Ti II 4468.5, Ti II 4469.1"
+Ti II 4488,A,4485.14,0.1301,52.45,other,confirmed,,Ti II 4488.3
+Fe I 4525-29,A,4526.41,0.156,16.13,other,confirmed,,"Fe I 4528.6, Fe I 4525.1"
+Ba II 4554,A,4553.99,0.1626,12.37,other,confirmed,,Ba II 4554.0
+Fe II/Ca I/Cr II 4584-88,A,4586.28,0.1496,15.48,other,confirmed,,"Fe II 4583.8, Ca I 4585.9, Cr II 4588.2"
+Cr II/Fe II/Fe I 4619-21,A,4618.85,0.1138,6.04,other,confirmed,,"Cr II 4618.8, Fe II 4620.5, Fe I 4619.3"
+Ti II/Cr II/Fe I 4629-34,A,4634.34,0.0569,44.53,other,confirmed,,"Ti II 4629.3, Cr II 4634.1, Fe I 4632.9"
+Ti II/Fe I/Fe II/Ti I 4655-57,A,4656.82,0.086,5.93,other,confirmed,,"Ti II 4657.2, Fe I 4654.6, Fe II 4657.0, Ti I 4656.5"
+Fe II/Fe I/Ti I 4667-68,A,4667.66,0.1771,9.48,other,confirmed,,"Fe II 4666.8, Fe I 4667.4, Ti I 4667.6"
+Fe I/Sc II/Sm II 4668-70,A,4668.14,0.1897,8.1,other,confirmed,,"Fe I 4668.1, Sc II 4670.4, Fe I 4669.2, Sm II 4669.4"
+Ti II/Fe I/Nd II 4707-09,A,4707.17,0.0913,11.58,other,confirmed,,"Ti II 4708.7, Fe I 4707.3, Nd II 4706.5"
+Fe I/Fe II 4731-34,A,4733.07,0.0705,7.31,other,confirmed,,"Fe I 4733.6, Fe II 4731.4, Fe I 4731.5"
+Ti II/Mn I 4763-66,A,4764.62,0.1506,6.34,other,confirmed,,"Ti II 4763.9, Ti II 4764.5, Ti II 4762.8, Mn I 4765.9"
+Ti II/Ni I 4805-07,A,4806.04,0.0456,6.89,other,confirmed,,"Ti II 4805.1, Ti II 4806.3, Ni I 4807.0"
+Cr II/Nd II/Mn I 4824-25,A,4825.14,0.0728,3.51,other,confirmed,,"Cr II 4824.1, Nd II 4825.5, Mn I 4823.5"
+Hβ  4861,A,4861.46,0.3641,11.45,Balmer,confirmed,,"H I 4861.3, H I 4861.4"
+Ti II/Fe I/Cr II 4872-76,A,4874.75,0.1002,5.59,other,confirmed,,"Ti II 4874.0, Fe I 4872.1, Cr II 4876.4"
+Fe I 4887-91,A,4887.8,0.0984,11.24,other,confirmed,,"Fe I 4889.0, Fe I 4890.8, Fe I 4888.6, Fe I 4887.2"
+La II/Fe II/Fe I 4920-24,A,4922.44,0.2138,7.24,other,confirmed,,"Fe II 4923.9, Fe I 4920.5, La II 4921.8, La II 4921.0"
+Ba II 4934,A,4936.48,0.0923,6.08,other,confirmed,,Ba II 4934.1
+Fe I/Nd II 4957-59,A,4958.38,0.0445,3.91,other,confirmed,,"Fe I 4957.6, Fe I 4957.3, Nd II 4959.1"
+Fe I/Ni I 4982-84,A,4983.73,0.0981,5.29,other,confirmed,,"Fe I 4983.9, Fe I 4982.5, Fe I 4983.2, Ni I 4984.1"
+Fe II/Ti I/Fe I 4991-93,A,4990.89,0.0862,20.0,other,confirmed,,"Ti I 4991.1, Fe I 4991.3, Fe II 4991.1, Fe II 4993.4"
+Fe I/Ti II 5002-06,A,5003.49,0.0707,6.35,other,confirmed,,"Fe I 5001.9, Fe I 5006.1, Fe I 5005.7, Ti II 5005.2"
+Ti I/Fe II/Ni I 5014-18,A,5016.59,0.2032,18.1,other,confirmed,,"Fe II 5018.4, Ti I 5014.2, Ni I 5017.6, Ti I 5016.2"
+Fe I/Ti I 5040-42,A,5039.41,0.1359,12.01,other,confirmed,,"Ti I 5040.0, Fe I 5040.9, Fe I 5041.8"
+Fe I/Ni I 5050-52,A,5052.2,0.0842,5.23,other,confirmed,,"Fe I 5051.6, Fe I 5049.8, Ni I 5051.5"
+Ni I/Fe I 5079-81,A,5077.97,0.1032,15.86,other,confirmed,,"Ni I 5080.5, Fe I 5079.2, Fe I 5079.7, Ni I 5081.1"
+Ni I/Fe II/Fe I 5099-5103,A,5100.79,0.0666,5.2,other,confirmed,,"Ni I 5099.9, Fe II 5100.6, Fe I 5098.7, Ni I 5103.0"
+Ti II/Fe I/Ni I/Nd II 5129-31,A,5130.69,0.1031,20.0,other,confirmed,,"Ti II 5129.2, Fe I 5131.5, Ni I 5129.4, Nd II 5130.6"
+Fe I/Ni I 5134-39,A,5134.87,0.0679,51.9,other,confirmed,,"Ni I 5137.1, Fe I 5133.7, Fe I 5139.5, Fe I 5139.2"
+Fe I/Fe II 5167-72,A,5169.95,0.245,7.98,other,confirmed,,"Fe II 5169.0, Fe I 5168.9, Fe I 5171.6, Fe I 5167.5"
+Cr I/Fe I 5206-09,A,5208.18,0.0998,10.59,other,confirmed,,"Cr I 5208.4, Cr I 5206.0, Fe I 5208.6"
+Fe I/Fe II/Nd II 5233-35,A,5233.68,0.139,12.29,other,confirmed,,"Fe I 5232.9, Fe II 5234.6, Nd II 5234.2, Fe I 5235.4"
+Fe I/Ca I 5270,A,5270.69,0.2325,18.84,other,confirmed,,"Fe I 5269.5, Fe I 5270.4, Ca I 5270.3"
+Cr II/Fe I 5307-11,A,5310.18,0.057,20.0,other,confirmed,,"Cr II 5308.4, Cr II 5310.7, Fe I 5307.4"
+Fe I/Ti II 5337-41,A,5339.94,0.0885,6.03,other,confirmed,,"Fe I 5341.0, Fe I 5339.9, Ti II 5336.8"
+Cr I/Ca I 5346-49,A,5349.53,0.0329,6.91,other,confirmed,,"Cr I 5348.3, Ca I 5349.5, Cr I 5345.8"
+Fe I 5367-71,A,5368.69,0.0999,9.17,other,confirmed,,"Fe I 5371.5, Fe I 5370.0, Fe I 5367.5"
+Fe I/Ti II/C I 5380-83,A,5383.22,0.0516,3.86,other,confirmed,,"Fe I 5383.4, Ti II 5381.0, C I 5380.3"
+Fe I/Cr I/Fe II 5410-15,A,5411.87,0.0901,43.62,other,confirmed,,"Cr I 5409.8, Fe I 5410.9, Fe I 5415.2, Fe II 5414.1"
+Fe I 5447,A,5448.37,0.0468,3.85,other,confirmed,,"Fe I 5446.9, Fe I 5446.6"
+Ni I/Cr II/Fe I 5477-78,A,5478.39,0.089,5.89,other,confirmed,,"Ni I 5476.9, Cr II 5478.4, Fe I 5476.6"
+Y II/Ca I/Ti I 5510-22,A,5516.04,0.0503,46.1,other,confirmed,,"Y II 5521.6, Ca I 5513.0, Ti I 5514.5, Y II 5509.9"
+Mg I/Sc II/Ti II 5527-30,A,5529.52,0.1098,8.93,other,confirmed,,"Mg I 5528.4, Sc II 5526.8, Ti II 5530.0"
+Ca I/Ni I 5590-94,A,5592.79,0.0699,14.09,other,confirmed,,"Ca I 5594.5, Ni I 5592.3, Ca I 5590.1, Ni I 5593.7"
+Fe I 5615-19,A,5618.33,0.0374,5.02,other,confirmed,,"Fe I 5615.6, Fe I 5618.6, Fe I 5615.3"
+Fe I/Sc II 5641-44,A,5642.08,0.0408,5.17,other,confirmed,,"Sc II 5641.0, Fe I 5641.4, Fe I 5644.0"
+Fe I/Y II 5659-63,A,5662.65,0.1211,11.22,other,confirmed,,"Y II 5662.9, Fe I 5662.5, Fe I 5658.8, Fe I 5662.9"
+Na I/Sc II/Fe I 5684-88,A,5686.78,0.0718,6.38,other,confirmed,,"Na I 5688.2, Sc II 5684.2, Fe I 5686.5"
+Ni I/Fe I 5709-12,A,5710.51,0.0393,5.84,other,confirmed,,"Fe I 5709.4, Ni I 5711.9, Ni I 5709.6, Ni I 5709.5"
+Ba II/Ca I 5854-57,A,5857.36,0.0641,7.6,other,confirmed,,"Ba II 5853.7, Ca I 5857.4"
+Na I/Ni I 5893-96,A,5894.22,0.1742,13.71,other,confirmed,,"Na I 5895.9, Ni I 5892.9"
+Ba II 6142,A,6145.3,0.0791,13.21,other,confirmed,,Ba II 6141.7
+Ca I/Fe I/Na I 6158-62,A,6158.67,0.0413,29.1,other,confirmed,,"Ca I 6162.2, Fe I 6157.7, Ca I 6161.3, Na I 6160.8"
+Sc II/Fe I/Fe II 6246-48,A,6245.29,0.0968,17.38,other,confirmed,,"Sc II 6245.6, Fe I 6246.3, Fe II 6247.6"
+Sc II/Fe I 6280-81,A,6280.58,0.1071,6.28,other,confirmed,,"Sc II 6279.8, Fe I 6280.6"
+Fe I/Sc II 6301-02,A,6302.78,0.0482,11.49,other,confirmed,,"Fe I 6301.5, Fe I 6302.5, Sc II 6300.7"
+Si II/Fe I/Si I 6344-53,A,6348.67,0.0437,4.45,other,confirmed,,"Si II 6347.1, Fe I 6344.1, Si I 6353.4"
+Si II/Fe II 6369-71,A,6372.5,0.0528,4.43,other,confirmed,,"Si II 6371.4, Fe II 6369.5"
+Fe I/Fe II 6417-21,A,6418.43,0.0391,8.16,other,confirmed,,"Fe II 6416.9, Fe I 6421.4, Fe I 6419.9"
+Ca I/Fe II 6433-39,A,6435.88,0.0457,7.13,other,confirmed,,"Ca I 6439.1, Fe II 6432.7"
+Ca I/Fe II/Fe I 6456-63,A,6459.87,0.0754,9.24,other,confirmed,,"Ca I 6462.6, Fe II 6456.4, Fe I 6462.7"
+Ba II 6497,A,6496.67,0.1829,8.39,other,confirmed,,Ba II 6496.9
+Fe II/Fe I 6516-18,A,6518.14,0.1104,5.92,other,confirmed,,"Fe II 6516.1, Fe I 6518.4"
+Hα  6563,A,6564.55,0.3064,10.28,Balmer,confirmed,,"H I 6562.9, H I 6562.7"
+Fe I/Ti II 6678-80,A,6680.7,0.0398,4.47,other,confirmed,,"Fe I 6678.0, Ti II 6680.1"

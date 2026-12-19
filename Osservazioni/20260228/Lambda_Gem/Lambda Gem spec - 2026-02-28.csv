@@ -1,0 +1,130 @@
+short_label,rank,wavelength_A,amplitude,fwhm_A,tag,label_status,discard_reason,labels
+H-13  3734,A,3734.71,0.2697,5.91,other,confirmed,,H I 3734.4
+H-12  3750,A,3749.81,0.3321,7.12,other,confirmed,,H I 3750.1
+H-11  3771,A,3770.89,0.4217,9.86,other,confirmed,,"H I 3770.6, H I 3770.7"
+H-10  3798,A,3797.68,0.5037,12.08,other,confirmed,,H I 3797.9
+H-9  3835,A,3835.3,0.602,13.96,Balmer,confirmed,,H I 3835.4
+,A,3846.89,0.0326,6.91,other,confirmed,,Fe I 3846.8
+Ni I 3858,A,3856.2,0.0164,4.13,other,confirmed,,Ni I 3858.3
+,A,3876.37,0.0112,6.78,other,confirmed,,Fe I 3873.8
+,A,3878.64,0.0532,6.01,other,confirmed,,Fe I 3878.7
+H-8  3889,A,3888.81,0.6387,14.59,Balmer,confirmed,,"H I 3889.0, H I 3889.1"
+Ti II 3901,A,3901.25,0.1006,9.95,other,confirmed,,Ti II 3900.5
+,A,3904.03,0.0248,8.24,other,confirmed,,Mg I 3903.9
+,A,3916.51,0.0173,3.78,other,unresolved_blend,"blend of 42 lines in window, strongest explains only 12% (< 15% needed)",
+,A,3928.76,0.027,3.23,other,confirmed,,Fe I 3927.9
+Ca II 3934,A,3933.47,0.4424,6.46,other,confirmed,,Ca II 3933.7
+,A,3943.97,0.0135,18.87,other,confirmed,,Al I 3944.0
+,A,3947.99,0.023,11.13,other,unresolved_blend,"blend of 21 lines in window, strongest explains only 15% (< 15% needed)",
+,A,3956.1,0.0619,8.01,other,confirmed,,Fe I 3956.7
+Hε  3970,A,3969.51,0.7151,16.5,Balmer,confirmed,,H I 3970.0
+,A,3983.35,0.0783,9.59,other,confirmed,,Fe I 3984.0
+Fe I 3997,A,3995.74,0.0502,18.84,other,confirmed,,Fe I 3997.4
+Ti II 4012,A,4013.92,0.0131,3.91,other,confirmed,,Ti II 4012.4
+Mn I 4031,A,4030.36,0.045,14.61,other,confirmed,,Mn I 4030.8
+Fe I 4046,A,4045.15,0.0126,2.15,other,confirmed,,Fe I 4045.8
+Ti II 4054,A,4054.19,0.0278,20,other,confirmed,,Ti II 4053.8
+,A,4080.46,0.0811,20,other,unresolved_blend,"blend of 80 lines in window, strongest explains only 14% (< 15% needed)",
+Hδ  4102,A,4101.79,0.6562,18.48,Balmer,confirmed,,"H I 4101.7, H I 4101.8"
+Fe II 4123,A,4121.32,0.0633,20,other,confirmed,,Fe II 4122.7
+Ti II 4172,A,4172.55,0.0099,3.22,other,confirmed,,Ti II 4171.9
+Fe I 4176,A,4175.2,0.0535,8.37,other,confirmed,,Fe I 4175.6
+,A,4184.62,0.021,14.26,other,confirmed,,Fe I 4184.9
+Fe I 4199,A,4200.23,0.0396,5.95,other,confirmed,,Fe I 4199.1
+Ca I 4227,A,4226.47,0.0517,5.65,other,confirmed,,Ca I 4226.7
+Fe II 4233,A,4234.83,0.036,5.77,other,confirmed,,Fe II 4233.2
+Fe I 4251,A,4249.66,0.0444,14.12,other,confirmed,,Fe I 4250.8
+Fe I 4260,A,4260.69,0.0329,4.38,other,confirmed,,Fe I 4260.5
+Fe I 4272,A,4272.6,0.0542,5.81,other,confirmed,,Fe I 4271.8
+Ti II 4290,A,4290.4,0.0313,5.65,other,confirmed,,Ti II 4290.2
+Ti II 4300,A,4301.27,0.0538,5.25,other,confirmed,,Ti II 4300.0
+Ti II 4315,A,4315.54,0.0523,20,other,confirmed,,Ti II 4315.0
+,A,4326.86,0.0354,7.65,other,confirmed,,Fe I 4325.8
+Hγ  4340,A,4340.55,0.6265,17.26,Balmer,confirmed,,"H I 4340.4, H I 4340.5"
+,A,4353.52,0.0679,7.85,other,confirmed,,Cr I 4351.8
+Fe I 4384,A,4384.91,0.0483,6.61,other,confirmed,,Fe I 4383.5
+Ti II 4395-4400,A,4398.02,0.0337,12.38,other,confirmed,,"Ti II 4395.0, Ti II 4399.8"
+Ti II 4418,A,4416.64,0.0563,5.81,other,confirmed,,Ti II 4417.7
+Ca I 4435,A,4434.15,0.0151,3.77,other,confirmed,,Ca I 4435.0
+Ti II 4444,A,4443.92,0.0353,5.76,other,confirmed,,Ti II 4443.8
+Ca I 4455,A,4454.36,0.0218,8.89,other,confirmed,,Ca I 4454.8
+Ti II 4468,A,4468.45,0.0342,7.15,other,confirmed,,Ti II 4468.5
+Mg II 4481,A,4481.51,0.088,4.95,other,confirmed,,Mg II 4481.1
+Fe II 4491,A,4490.6,0.029,5.65,other,confirmed,,Fe II 4491.4
+,A,4518.37,0.0113,18.84,other,confirmed,,Fe II 4520.2
+,A,4524.04,0.013,14.44,other,confirmed,,Fe II 4522.6
+Ti II 4534,A,4533.15,0.0264,5.09,other,confirmed,,Ti II 4534.0
+Fe II 4542,A,4542.4,0.0056,1.64,other,confirmed,,Fe II 4541.5
+Ti II 4550,A,4549.74,0.0333,4.4,other,confirmed,,Ti II 4549.6
+,A,4554.3,0.0407,14.72,other,confirmed,,Ba II 4554.0
+Fe II 4556,A,4556.23,0.0119,4.28,other,confirmed,,Fe II 4555.9
+Ti II 4564,A,4565.15,0.0119,3.15,other,confirmed,,Ti II 4563.8
+Ti II 4572,A,4572.19,0.0226,3.66,other,confirmed,,Ti II 4572.0
+Fe II 4584,A,4585.18,0.049,14.52,other,confirmed,,Fe II 4583.8
+,A,4602.22,0.0048,8.32,other,confirmed,,Fe I 4602.9
+Cr II 4619,A,4618.44,0.0296,8.36,other,confirmed,,Cr II 4618.8
+Cr II 4634,A,4632.19,0.0268,9.8,other,confirmed,,Cr II 4634.1
+Fe I 4647,A,4647.41,0.0053,17.81,other,confirmed,,Fe I 4647.4
+Fe II 4657,A,4656.03,0.0091,4.82,other,confirmed,,Fe II 4657.0
+Fe II 4667,A,4668.21,0.0317,6.34,other,confirmed,,Fe II 4666.8
+Mg I 4703,A,4705.24,0.0248,12.79,other,confirmed,,Mg I 4703.0
+Fe II 4731,A,4732.92,0.0202,12.08,other,confirmed,,Fe II 4731.4
+,A,4752.14,0.0074,12.99,other,confirmed,,Mn I 4754.0
+,A,4764.64,0.0243,8.72,other,unresolved_blend,"blend of 18 lines in window, strongest explains only 14% (< 15% needed)",
+C I 4772,A,4772.78,0.0096,3.77,other,confirmed,,C I 4771.7
+Ti II 4780,A,4779.6,0.0146,7.25,other,confirmed,,Ti II 4780.0
+Ti II 4799,A,4800,0.0067,1.55,other,confirmed,,Ti II 4798.5
+Ti II 4805,A,4805.37,0.0082,3.53,other,confirmed,,Ti II 4805.1
+,A,4833.22,0.0287,18.84,other,confirmed,,Cr II 4836.2
+,A,4843.97,0.0327,11.28,other,uncertain_discarded,confirm frac too low (0.18),
+,A,4848.53,0.0267,6.47,other,confirmed,,Cr II 4848.2
+Hβ  4861,A,4861.28,0.5776,19.24,Balmer,confirmed,,"H I 4861.3, H I 4861.4"
+,A,4875.36,0.03,7.71,other,confirmed,,Cr II 4876.4
+Y II 4884,A,4884.3,0.0537,20,other,confirmed,,Y II 4883.7
+,A,4895.39,0.0078,18.84,other,confirmed,,Fe I 4891.5
+Ti II 4911,A,4909.35,0.0149,11.19,other,confirmed,,Ti II 4911.2
+Fe II 4924,A,4922.27,0.0501,8.2,other,confirmed,,Fe II 4923.9
+Ba II 4934,A,4934.3,0.0249,5.84,other,confirmed,,Ba II 4934.1
+Fe I 4939,A,4938.85,0.0085,2.28,other,confirmed,,Fe I 4938.8
+Fe I 4957-58,A,4956.99,0.0292,6.56,other,confirmed,,"Fe I 4957.6, Fe I 4957.3"
+Fe I 4982,A,4983.52,0.0308,6.11,other,confirmed,,Fe I 4982.5
+Fe II 4993,A,4992.34,0.0124,6.71,other,confirmed,,Fe II 4993.4
+Fe I 5006,A,5004.78,0.0364,9.04,other,confirmed,,Fe I 5005.7
+Fe II-Ca II 5018-20,A,5018.46,0.0557,8.81,other,confirmed,,Fe II 5018.4
+,A,5019.51,0.0083,3.22,other,confirmed,,Ca II 5020.0
+Sc II 5031,A,5031.24,0.0161,7.3,other,confirmed,,Sc II 5031.0
+Fe I 5041,A,5040.43,0.039,6.86,other,confirmed,,Fe I 5040.9
+C I 5052,A,5053.31,0.0236,9.72,other,confirmed,,C I 5052.2
+Si II 5056,A,5056.51,0.0085,1.78,other,confirmed,,Si II 5056.0
+Fe I 5097,A,5098.72,0.0205,7,other,confirmed,,Fe I 5097.0
+Ti II 5129,A,5126.61,0.0096,7.66,other,confirmed,,Ti II 5129.2
+Ti II 5154,A,5154.1,0.0097,8,other,confirmed,,Ti II 5154.1
+Fe II 5169,A,5169.26,0.0829,8.45,other,confirmed,,Fe II 5169.0
+,A,5182.22,0.0124,19.12,other,uncertain_discarded,confirm frac too low (0.06),
+Mg I 5184,A,5184.79,0.0208,4.94,other,confirmed,,Mg I 5183.6
+Ti II 5189,A,5190.86,0.0168,12.6,other,confirmed,,Ti II 5188.7
+Cr I 5204,A,5204.58,0.0168,20,other,confirmed,,Cr I 5204.5
+Fe I 5233,A,5231.27,0.0428,13.24,other,confirmed,,Fe I 5232.9
+Cr II 5306,A,5305.22,0.0137,18.84,other,confirmed,,Cr II 5305.9
+Fe II 5317,A,5316.52,0.0379,5.36,other,confirmed,,"Fe II 5316.6, Fe II 5316.8"
+Fe I 5328,A,5328.2,0.0439,10.37,other,confirmed,,Fe I 5328.0
+Fe I 5340,A,5339.29,0.0368,6.33,other,confirmed,,Fe I 5339.9
+Ca I 5349,A,5349.64,0.0114,8.88,other,confirmed,,Ca I 5349.5
+,A,5367.56,0.0089,8.87,other,confirmed,,Fe I 5367.5
+Fe I 5367-71,A,5368.39,0.0292,15.78,other,confirmed,,"Fe I 5370.0, Fe I 5371.5"
+Fe I 5383,A,5382.46,0.025,6.25,other,confirmed,,Fe I 5383.4
+Fe I 5415,A,5414.36,0.0069,4.53,other,confirmed,,Fe I 5415.2
+Fe I 5430,A,5428.61,0.0192,19.39,other,confirmed,,Fe I 5429.7
+Mg I 5528,A,5529.54,0.0271,12.58,other,confirmed,,Mg I 5528.4
+Fe I 5659,A,5660.14,0.0154,8.51,other,confirmed,,Fe I 5658.8
+,A,5892.74,0.0576,15.16,other,uncertain_discarded,confirm frac too low (0.32),
+,A,5945.78,0.0203,10.22,other,uncertain_discarded,confirm frac too low (0.13),
+Fe II 6248,A,6244.72,0.0208,19.58,other,confirmed,,Fe II 6247.6
+,A,6279.19,0.0563,7.67,other,uncertain_discarded,confirm frac too low (0.03),
+Si II 6347,A,6347.78,0.0292,6.03,other,confirmed,,Si II 6347.1
+Si II 6371,A,6371.55,0.021,6.43,other,confirmed,,Si II 6371.4
+Ca II/Fe II 6456-57,A,6458.56,0.0338,9.98,other,confirmed,,"Ca II 6456.9, Fe II 6456.4"
+,A,6517.08,0.0358,6.78,other,uncertain_discarded,confirm frac too low (0.20),
+,A,6545.72,0.0406,20,other,uncertain_discarded,confirm frac too low (0.16),
+Hα  6563,A,6563.34,0.4284,17.59,Balmer,confirmed,,"H I 6562.9, H I 6562.7"
+,A,6582.2,0.0334,17.82,other,uncertain_discarded,confirm frac too low (0.07),
